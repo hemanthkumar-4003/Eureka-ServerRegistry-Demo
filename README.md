@@ -4,6 +4,7 @@ A Spring Cloud Netflix Eureka setup demonstrating service registration and disco
 
 ---
 
+
 ## Projects
 
 | Project | Port | Role |
